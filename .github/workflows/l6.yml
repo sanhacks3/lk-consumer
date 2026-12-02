@@ -1,0 +1,5 @@
+name: l6
+on: [workflow_dispatch]
+jobs:
+  j:
+    uses: sanhacks3/lk-action/.github/workflows/r.yml@main
