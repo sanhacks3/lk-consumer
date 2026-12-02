@@ -18,7 +18,7 @@ dependencies:
         ref: 'v1'
         commit: 'sha1-347ce6c4883d2b036b189a56cd9d44414ed2370f'
         owner_id: 360691694
-        repo_id: 1481285535
+        repo_id: 1481252415
     'actions/checkout@v4':
         ref: 'v4'
         commit: 'sha1-11d5960a326750d5838078e36cf38b85af677262'
