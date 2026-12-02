@@ -1,7 +1,0 @@
-name: ci4
-on: [workflow_dispatch]
-jobs:
-  j:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: sanhacks3/lk-action@347ce6c4883d2b036b189a56cd9d44414ed2370f
