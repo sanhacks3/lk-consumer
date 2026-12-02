@@ -1,5 +1,7 @@
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/l7.yml':
+        - 'sanhacks3/lk-action/dockeract@v3'
     '.github/workflows/l5.yml':
         - 'sanhacks3/lk-action@v2'
     '.github/workflows/l6.yml': []
@@ -9,6 +11,11 @@ workflows:
     '.github/workflows/l4.yml':
         - 'actions/checkout@v4'
 dependencies:
+    'sanhacks3/lk-action/dockeract@v3':
+        ref: 'v3'
+        commit: 'sha1-89be53c6c5638c76345c0172467c73ba91bfac0c'
+        owner_id: 360691694
+        repo_id: 1481285535
     'sanhacks3/lk-action@v2':
         ref: 'v2'
         commit: 'sha1-51b771b1f8e7264b807959d7daee53fb7a4fbd7d'
