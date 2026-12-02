@@ -1,0 +1,8 @@
+name: local
+description: local
+runs:
+  using: composite
+  steps:
+    - uses: sanhacks3/lk-action@main
+    - run: echo LOCAL_COMPOSITE_RAN
+      shell: bash
