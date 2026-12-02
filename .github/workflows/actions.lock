@@ -1,5 +1,7 @@
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/l8.yml':
+        - 'sanhacks3/lk-action@v4'
     '.github/workflows/l7.yml':
         - 'sanhacks3/lk-action@v3'
     '.github/workflows/l5.yml':
@@ -11,6 +13,11 @@ workflows:
     '.github/workflows/l4.yml':
         - 'actions/checkout@v4'
 dependencies:
+    'sanhacks3/lk-action@v4':
+        ref: 'v4'
+        commit: 'sha1-cd55490959392efbbb63eadb5d9e3a7817c3a714'
+        owner_id: 360691694
+        repo_id: 1481285535
     'sanhacks3/lk-action@v3':
         ref: 'v3'
         commit: 'sha1-89be53c6c5638c76345c0172467c73ba91bfac0c'
