@@ -1,7 +1,0 @@
-name: ci3
-on: [workflow_dispatch, push]
-jobs:
-  j:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: sanhacks3/lk-action@refs/pull/1/head
