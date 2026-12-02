@@ -1,0 +1,7 @@
+name: l5
+on: [workflow_dispatch]
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sanhacks3/lk-action@v2
