@@ -1,10 +1,12 @@
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/ci4.yml':
-        - 'sanhacks3/lk-action@347ce6c4883d2b036b189a56cd9d44414ed2370f'
+    '.github/workflows/l1.yml':
+        - 'sanhacks3/lk-action@v1'
+    '.github/workflows/l3.yml': []
+    '.github/workflows/l4.yml': []
 dependencies:
-    'sanhacks3/lk-action@347ce6c4883d2b036b189a56cd9d44414ed2370f':
-        ref: '347ce6c4883d2b036b189a56cd9d44414ed2370f'
+    'sanhacks3/lk-action@v1':
+        ref: 'v1'
         commit: 'sha1-347ce6c4883d2b036b189a56cd9d44414ed2370f'
         owner_id: 360691694
         repo_id: 1481285535
