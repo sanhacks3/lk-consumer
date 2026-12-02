@@ -4,4 +4,4 @@ jobs:
   j:
     runs-on: ubuntu-latest
     steps:
-      - uses: sanhacks3/lk-action@78fc1521e2210ce96899225d4d6d31971a22fcda
+      - uses: sanhacks3/lk-action@347ce6c4883d2b036b189a56cd9d44414ed2370f
